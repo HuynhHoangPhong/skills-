@@ -1,0 +1,4 @@
+Docker Compose Patterns
+Source: https://github.com/docker/skills/tree/main/skills/docker-compose-patterns
+Source commit: ce4693b88722334625780ca8e9d54201b2d96f6d
+License: Apache-2.0 (see LICENSE)

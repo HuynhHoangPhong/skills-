@@ -1,0 +1,4 @@
+DevOps Engineer
+Source: https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/devops-engineer
+Source commit: a18b83dc75227e1900e1cdd450d5834dd6cf7e9f
+License: MIT; see DEVOPS_ENGINEER_LICENSE.txt

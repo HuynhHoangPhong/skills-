@@ -1,0 +1,4 @@
+drawio-skill
+Source: https://github.com/Agents365-ai/drawio-skill/tree/main/skills/drawio-skill
+Source commit: 4b05df22fe83e7c709c1b6516747ae07f10a2fcb
+License: MIT; see drawio-skill/LICENSE

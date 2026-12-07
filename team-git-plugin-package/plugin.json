@@ -1,0 +1,16 @@
+{
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "longDescription": "Manage Git branches and request approval before commits and pushes.",
+        "capabilities": [],
+        "displayName": "Team Git Workflow",
+        "shortDescription": "Team Git workflow"
+      }
+    }
+  },
+  "name": "team-git-workflow",
+  "description": "A careful team Git and GitHub workflow.",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "version": "0.1.0"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Git Workflow"
+  short_description: "Manage branches, commits, and pull requests"
+  default_prompt: "Use this skill to manage my Git workflow and ask me to approve the exact commit and push."

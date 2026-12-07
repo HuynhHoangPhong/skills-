@@ -1,0 +1,4 @@
+Requirements Analysis
+Source: https://github.com/Emmraan/agent-skills/tree/main/skills/agent-meta/requirements-analysis
+Source commit: 4c2ea06aa2aba5465a0f088228283f34fc9dae5b
+License: MIT; see LICENSE.txt
